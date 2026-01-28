@@ -16,5 +16,14 @@ if command == "add":
 elif command == "sub":
     result = num1 - num2
     print(result)
+elif command == "mul":
+    result = num1 * num2
+    print(result)
+elif command == "div":
+    if num2 != 0:
+        result = num1 / num2
+        print(result)
+    else:
+        print("Error: Division by zero is not allowed.")
 else:
-    print("Unknown command. Use 'add' or 'sub'.")
+    print("Unknown command. Use 'add', 'sub', 'mul', or 'div'.")
